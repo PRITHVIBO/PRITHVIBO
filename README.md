@@ -1,57 +1,71 @@
-# Hi 👋, I'm Bhavya Gupta
+# Bhavya Gupta 👋
 
-### 🚀 CSE Student | Open Source Contributor | Hackathon Builder | Developer
+I’m a computer science student building tools I use to study, plan projects and track progress. I work with JavaScript, React, PHP and Python, and I contribute to open source through GirlScript Summer of Code.
 
-💻 Passionate about building real-world projects and exploring new technologies.
+[Portfolio](https://www.bhavyagupta.space/) · [Experience and contact](https://business.bhavyagupta.space/) · [Project directory](#project-directory) · [Open source](#open-source)
 
-🌸 Currently contributing to **GirlsScript Summer of Code 2026**
+## Try a project
 
-🏆 Participating in hackathons, building projects, and growing through open source.
+| [DSA Intelligencia](https://prithvibo.github.io/Dsa_track_app/) | [QueryQuest](https://prithvibo.github.io/sql-tracker-app/) |
+| --- | --- |
+| [![DSA dashboard with a practice roadmap and review queue](previews/dsa-intelligencia.webp)](https://prithvibo.github.io/Dsa_track_app/) | [![QueryQuest dashboard with SQL topics and a practice queue](previews/queryquest.webp)](https://prithvibo.github.io/sql-tracker-app/) |
+| Search 839 problems by pattern and build a review queue. [DSA source](https://github.com/PRITHVIBO/Dsa_track_app) | Pick from 478 SQL questions, save a query and revisit earlier attempts. [SQL source](https://github.com/PRITHVIBO/sql-tracker-app) |
 
-- 🔭 Currently working on **Open Source Contributions**
-- 🌱 Learning **DSA, AI/ML, Web Development & Core CS**
-- 💡 Interested in **AI, Web Development, Open Source & Software Engineering**
-- 🚀 Building projects and participating in **Hackathons**
-- 🤝 Open to collaboration on interesting projects
-- 
-## 🏆 GSSoC 2026 Badges
+| [PUPIL](https://prithvibo.github.io/PUPIL-MERN/legacy-reference/pupil-html/) | [Accent International](https://accent-international.vercel.app/) |
+| --- | --- |
+| [![PUPIL’s open computer science curriculum and course tracks](previews/pupil.webp)](https://prithvibo.github.io/PUPIL-MERN/legacy-reference/pupil-html/) | [![Accent International’s dental supply catalogue homepage](previews/accent.webp)](https://accent-international.vercel.app/) |
+| Explore six computer science tracks in the original HTML curriculum. [MERN implementation](https://github.com/PRITHVIBO/PUPIL-MERN) | Browse dental supplies by product and brand, then build a quote request. [Catalogue source](https://github.com/PRITHVIBO/accent-international-site) |
 
-<p align="center">
-  <img src="./gssoc-badge-power_contributor.png" width="120" alt="GSSoC 2026 Power Contributor"/>
-  <img src="./gssoc-badge-rising_star.png" width="100" alt="Rising Star"/>
-  <img src="./gssoc-badge-role_contributor.png" width="100" alt="Contributor"/>
-  <img src="./gssoc-badge-point_scorer.png" width="100" alt="Point Scorer"/>
-</p>
+## Project directory
 
-<p align="center">
-  <img src="./gssoc-badge-bounty_hunter.png" width="100" alt="Bounty Hunter"/>
-  <img src="./contributor.png" width="100" alt="Contributor"/>
-  <img src="./open.png" width="100" alt="Open Source"/>
-  <img src="./ai.png" width="100" alt="AI Contributor"/>
-</p>
+Select a project name to read the code. Screenshots show sample data.
 
-<p align="center">
-  <b>🏅 Power Contributor | 🌸 Proud GSSoC 2026 Contributor | Building, Learning & Contributing to Open Source 🚀</b>
-</p>
-## 🌐 My Digital Portfolio
+### Learning and practice
 
-<p align="center">
-  <a href="https://bhavyagupta.space">
-    <img src="https://img.shields.io/badge/Visit%20My%20Website-bhavyagupta.space-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Bhavya Gupta Portfolio"/>
-  </a>
-</p>
+| Project | What you can do | Explore |
+| --- | --- | --- |
+| [CloudLab](https://github.com/PRITHVIBO/cloud-project-tracker) | Compare cloud projects and track each deployment step. | [Screenshot](previews/cloudlab.webp) |
+| [StackForge](https://github.com/PRITHVIBO/web-dev-tracker) | Organize web projects by stack and save build notes. | [Screenshot](previews/stackforge.webp) |
+| [Tutify](https://github.com/PRITHVIBO/Tutify) | Explore tutor discovery, booking and feedback workflows. | [Landing page](https://prithvibo.github.io/Tutify/) · [Screenshot](previews/tutify.webp) |
+| [EDTEL](https://github.com/PRITHVIBO/EDTEL) | Browse courses and manage enrollments in a PHP dashboard. | [Project guide (PDF)](https://github.com/PRITHVIBO/EDTEL/blob/main/docs/EDTEL_Project_Documentation.pdf) |
+| [C++ practice](https://github.com/PRITHVIBO/CPP-Programming) | Work through small programs on functions and arrays. | [Array exercise](https://github.com/PRITHVIBO/CPP-Programming/blob/main/arropp.cpp) |
 
-🚀 **[bhavyagupta.space](https://bhavyagupta.space)** is my personal digital space where I showcase my work, projects, experiments, and journey as a developer.
+### Productivity and community
 
-### 🔥 What you'll find there
+| Project | What you can do | Explore |
+| --- | --- | --- |
+| [DayPilot](https://github.com/PRITHVIBO/daypilot-main) | Turn daily notes into tasks, reminders and project reviews. | [Sign in](https://projects.bhavyagupta.space/) · [Dashboard guide](https://github.com/PRITHVIBO/daypilot-main/blob/main/CONNECTED-DASHBOARD.md) |
+| [FocusTodo](https://github.com/PRITHVIBO/react-todo-app) | Add and filter tasks that stay in the browser after a reload. | [Try it](https://prithvibo.github.io/react-todo-app/) · [Screenshot](previews/focus-todo.webp) |
+| [Expense Tracker](https://github.com/PRITHVIBO/expense-tracker) | Enter income and expenses to calculate a running balance. | [Try it](https://prithvibo.github.io/expense-tracker/) · [Screenshot](previews/expense-tracker.webp) |
+| [TechForum](https://github.com/PRITHVIBO/DiscussionForum) | Follow threaded replies and moderate a PHP and MySQL forum. | [Project report](https://github.com/PRITHVIBO/DiscussionForum/blob/main/Discussion_Forum_Report_v2.md) |
+| [Info Media](https://github.com/PRITHVIBO/Prototype1) | Read the staging notes for an educational media app. | [Project status](https://github.com/PRITHVIBO/Prototype1/blob/main/README.md) |
 
-- 💻 **Projects & Development Work** — Web applications, experiments, and technical projects
-- 🚀 **Hackathons & Achievements** — My journey through hackathons, competitions, and learning experiences
-- 🌸 **Open Source** — My contributions and growth through communities like GSSoC 2026
-- 🤖 **AI & Technology** — Exploring AI, ML, automation, and emerging technologies
-- 🌐 **Web Development** — Projects built using modern web technologies
-- 📝 **Blogs & Learning Journey** — Sharing experiences, ideas, and things I learn along the way
+Earlier versions include the [original DayPilot assistant](https://github.com/PRITHVIBO/daypilot), [DayPilot 2.x](https://github.com/PRITHVIBO/DayPilot-2.0) and the [TechForum team project](https://github.com/PRITHVIBO/PROJECT-1).
 
-<p align="center">
-  <b>🌟 Build • Learn • Experiment • Contribute • Repeat</b>
+### Data and automation
+
+| Project | What you can do | Explore |
+| --- | --- | --- |
+| [Telecom Churn Dashboard](https://github.com/PRITHVIBO/Telecom_Churn_Dashboard) | Explore customer churn in Streamlit and inspect the model training steps. | [Training notebook](https://github.com/PRITHVIBO/Telecom_Churn_Dashboard/blob/main/Telecom_Churn_Training.ipynb) |
+| [Python practice](https://github.com/PRITHVIBO/Python-Programming) | Work through exploratory analysis, outliers and feature scaling. | [Feature scaling notebook](https://github.com/PRITHVIBO/Python-Programming/blob/main/Feature_Scaling.ipynb) |
+| [FoodExpress CI](https://github.com/PRITHVIBO/foodexpress-ci) | Follow Python cart and order tests through a Jenkins build. | [Pipeline](https://github.com/PRITHVIBO/foodexpress-ci/blob/main/Jenkinsfile) |
+
+## Open source
+
+These are forks of community projects. The demos belong to the upstream teams.
+
+- [EaseMotion CSS](https://github.com/PRITHVIBO/EaseMotion-css) · [Interactive demo](https://saptarshi-coder.github.io/EaseMotion-css/demo.html) — CSS animations and reusable interface components.
+- [NexaSphere](https://github.com/PRITHVIBO/NexaSphere) · [Community site](https://nexasphere-glb.vercel.app/) — student events, activities and team profiles.
+
+### GirlScript Summer of Code 2026
+
+<p>
+  <img src="./gssoc-badge-power_contributor.png" width="88" alt="Power Contributor">
+  <img src="./gssoc-badge-rising_star.png" width="88" alt="Rising Star">
+  <img src="./gssoc-badge-role_contributor.png" width="88" alt="Contributor role">
+  <img src="./gssoc-badge-point_scorer.png" width="88" alt="Point Scorer">
+  <img src="./gssoc-badge-bounty_hunter.png" width="88" alt="Bounty Hunter">
+  <img src="./contributor.png" width="88" alt="Contributor">
+  <img src="./open.png" width="88" alt="Open Source">
+  <img src="./ai.png" width="88" alt="AI Contributor">
 </p>
