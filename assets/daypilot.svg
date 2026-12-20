@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="286" viewBox="0 0 1000 286" role="img" aria-labelledby="title desc">
+  <title id="title">How the four trackers connect to DayPilot</title>
+  <desc id="desc">Each tracker can send progress totals to DayPilot. Saved solutions and notes stay in the browser.</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".3">
+      <stop stop-color="#0d213a"/>
+      <stop offset="1" stop-color="#154759"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.25" fill="#a6f1ed" opacity=".14"/>
+    </pattern>
+  </defs>
+  <rect width="1000" height="286" rx="22" fill="url(#sky)"/>
+  <rect x="345" y="14" width="630" height="258" fill="url(#dots)"/>
+  <g fill="none" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Code, database, browser and cloud. -->
+    <path d="M48 27q-8 0-8 7v4q0 7-8 7 8 0 8 7v4q0 7 8 7m9-36q8 0 8 7v4q0 7 8 7-8 0-8 7v4q0 7-8 7" stroke="#ff9879"/>
+    <g stroke="#91c7ff">
+      <ellipse cx="52" cy="98" rx="17" ry="7"/>
+      <path d="M35 98v23a17 7 0 0 0 34 0V98m-34 11a17 7 0 0 0 34 0"/>
+    </g>
+    <g stroke="#72dfbf">
+      <rect x="32" y="158" width="40" height="32" rx="5"/>
+      <path d="M32 168h40m-26 8-4 4 4 4m12-8 4 4-4 4" stroke-width="3"/>
+    </g>
+    <path d="M39 251a10 10 0 0 1-1-20 14 14 0 0 1 27 1 10 10 0 0 1-1 19Z" stroke="#ceaffd"/>
+    <path d="M345 45h21c50 0 52 98 102 98" stroke="#ff9879"/>
+    <path d="M345 110h21c49 0 55 33 102 33" stroke="#91c7ff"/>
+    <path d="M345 175h21c49 0 55-32 102-32" stroke="#72dfbf"/>
+    <path d="M345 240h21c50 0 52-97 102-97" stroke="#ceaffd"/>
+    <path d="M468 143h189m-16-15 16 15-16 15" stroke="#ffce89" stroke-width="5"/>
+    <circle cx="468" cy="143" r="8" fill="#f9ce8f" stroke="#12364d"/>
+    <!-- A schematic view of the dashboard, with task and progress indicators. -->
+    <rect x="687" y="39" width="273" height="208" rx="16" fill="#0d253b" stroke="#5a93a2" stroke-width="2"/>
+    <path d="M687 116h273" stroke="#396073" stroke-width="2"/>
+    <path d="M715 87a16 16 0 0 1 32 0M711 87h40m-20-28v4m-20 4 4 4m36-4-4 4" stroke="#ffce89"/>
+    <path d="m715 153 7 7 13-15m-20 44 7 7 13-15" stroke="#72dfbf"/>
+    <path d="M750 154h60m-60 37h38" stroke="#8eafbd" stroke-width="7"/>
+    <path d="M844 208h85" stroke="#396073" stroke-width="2"/>
+    <g stroke-width="12">
+      <path d="M856 190v-27" stroke="#ff9879"/>
+      <path d="M876 190v-44" stroke="#91c7ff"/>
+      <path d="M896 190v-18" stroke="#72dfbf"/>
+      <path d="M916 190v-34" stroke="#ceaffd"/>
+    </g>
+  </g>
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="29" font-weight="600" fill="#fff7e5">
+    <text x="93" y="55">DSA Intelligencia</text>
+    <text x="93" y="120">QueryQuest</text>
+    <text x="93" y="185">StackForge</text>
+    <text x="93" y="250">CloudLab</text>
+    <text x="555" y="108" text-anchor="middle" fill="#ffce89">Totals only</text>
+    <text x="775" y="91" font-size="37" font-weight="700">DayPilot</text>
+  </g>
+</svg>

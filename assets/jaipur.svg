@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="244" viewBox="0 0 1000 244" role="img" aria-labelledby="title desc">
+  <title id="title">Bhavya Gupta · Software developer</title>
+  <desc id="desc">A kite above the arched windows of Hawa Mahal in Jaipur at sunset.</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".3">
+      <stop stop-color="#0d213a"/>
+      <stop offset=".53" stop-color="#143c53"/>
+      <stop offset=".85" stop-color="#247889"/>
+      <stop offset="1" stop-color="#438f96"/>
+    </linearGradient>
+    <radialGradient id="sunlight">
+      <stop stop-color="#ffb277" stop-opacity=".86"/>
+      <stop offset="1" stop-color="#ffbd89" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#fff2bf"/>
+      <stop offset="1" stop-color="#ffaf68"/>
+    </linearGradient>
+    <linearGradient id="sandstone" x2=".12" y2="1">
+      <stop stop-color="#ff9870"/>
+      <stop offset="1" stop-color="#b33c50"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1000" height="244" rx="22"/></clipPath>
+    <path id="star" fill="#ffebc3" d="M0-5Q.6-.6 5 0Q.6.6 0 5Q-.6.6-5 0Q-.6-.6 0-5"/>
+    <g id="window">
+      <path d="M-12 0v-18q0-7 12-12 12 5 12 12V0" fill="#a54351" stroke="#ffb079" stroke-width="1.4"/>
+      <path d="M-8 0v-14q-2-3 1-5 0-3 3-3l4-4 4 4q3 0 3 3 3 2 1 5V0" fill="#422d49"/>
+      <path d="M-5 0v-12q0-4 5-7 5 3 5 7V0" fill="currentColor"/>
+      <path d="M-14 0h28m-27-13h4m18 0h4" fill="none" stroke="#ffd293" stroke-width="1.7"/>
+    </g>
+    <g id="dome">
+      <path d="M-18 0q3-2 3-6c0-10 10-9 15-18 5 9 15 8 15 18q0 4 3 6" fill="#ff9b69" stroke="#ffce8e" stroke-width="1.4"/>
+      <path d="M-15 0C-6-4-13-10 0-23-5-10 0-3-4 0M3 0Q8-8 0-23C14-11 8-6 15 0" fill="#d25450"/>
+      <path d="M0-23v-11M-20 0h40" fill="none" stroke="#ffdc94" stroke-width="2"/>
+      <circle cy="-27" r="2.2" fill="#ffcc77"/>
+    </g>
+    <!-- One projecting bay with a domed canopy and two recessed windows. -->
+    <g id="bay">
+      <path d="M-18 0v129h36V0" fill="url(#sandstone)" stroke="#ffac78" stroke-width="1.4"/>
+      <path d="M-18 2h7v126h-7zm29 0h7v126h-7z" fill="#b2464d" opacity=".6"/>
+      <use xlink:href="#dome"/>
+      <path d="M-20 2h40l-5 6h-30zm0 48h40l-5 6h-30zm0 49h40l-5 6h-30z" fill="#7f3449"/>
+      <use xlink:href="#window" y="41"/>
+      <use xlink:href="#window" y="90" color="#743449"/>
+      <path d="M-20 48h40m-40 49h40" stroke="#ffbb76" stroke-width="3"/>
+      <path d="M-20 44h40m-40 49h40" stroke="#ffb075" stroke-dasharray="2 3" stroke-width="2"/>
+    </g>
+    <g id="wing">
+      <path d="M0 0h18v26h40v26h40v26h40v26h40v100H0" fill="#c64e51" stroke="#ffbe81" stroke-width="2"/>
+      <use xlink:href="#bay" x="40" y="26" color="#ffce77"/>
+      <use xlink:href="#bay" x="80" y="52" color="#81364b"/>
+      <use xlink:href="#bay" x="120" y="78" color="#ffbf62"/>
+      <use xlink:href="#bay" x="160" y="104" color="#83384a"/>
+    </g>
+    <g id="pavilion">
+      <path d="M-14 0v-22h-4v-3q5 0 6-5Q-12-38 0-44q12 6 12 14 1 5 6 5v3h-4V0h-5v-14q0-5-9-7-9 2-9 7V0Z"/>
+      <path d="M0-43v-7" stroke="#112b42" stroke-width="2"/>
+    </g>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <path fill="url(#sky)" d="M0 0h1000v244H0z"/>
+    <circle cx="717" cy="163" r="210" fill="url(#sunlight)"/>
+    <g opacity=".9">
+      <use xlink:href="#star" x="49" y="45"/>
+      <use xlink:href="#star" x="402" y="35"/>
+      <use xlink:href="#star" x="572" y="114"/>
+      <use xlink:href="#star" x="782" y="36"/>
+      <use xlink:href="#star" x="959" y="66"/>
+      <path d="M111 27h1m120 16h1m84-22h1m165 33h1m23-28h1m39 44h1m53-48h1m89 28h1m40-32h1m176 22h1m66-16h1M34 181h1m430-8h1m64-24h1m63-64h1" stroke="#fff3d1" stroke-width="2.1" stroke-linecap="round"/>
+    </g>
+    <circle cx="717" cy="150" r="83" fill="url(#sun)"/>
+    <path d="M585 138h97m-47 7h61m24-39h50m-119 55h-98m376-67h104m-74 7h54" fill="none" stroke="#ffe4af" stroke-width="2" opacity=".6" stroke-linecap="round"/>
+    <path d="M380 244Q451 173 524 198T636 177T738 162L932 145Q987 101 1032 112V250" fill="#306278"/>
+    <path d="M251 245Q345 194 435 218T602 194Q659 149 742 190L970 166 1020 142V250" fill="#20415b"/>
+    <path d="M0 206q44-4 104 12t118 3q92-12 157 9t121-9q81-35 176 8v37H0" fill="#0d223a"/>
+
+    <!-- Kite and string over the Aravalli hills. -->
+    <path d="M629 50c-11 39 33 47-11 88-15 14-30 13-38 28s6 33 36 38" stroke="#f9d89d" stroke-width="1.6" fill="none"/>
+    <g transform="translate(630 49) rotate(21)">
+      <path d="M0-29 26-4 0 26-26-4Z" fill="#ff8567"/>
+      <path d="M0-29 26-4 0 0-26-4Z" fill="#ffe49a"/>
+      <path d="M0 0 26-4 0 26Z" fill="#cf4448"/>
+      <path d="M0-29V26M-26-4Q0-17 26-4" fill="none" stroke="#fff0bc" stroke-width="1.4"/>
+      <path d="M0 22 9 32H-9Z" fill="#ffc875"/>
+    </g>
+    <path d="m636 98-9-3 2 9 10-10 1 9-9-2m-8 35-8-6-2 9 14-6-2 11-8-9" fill="#ff9861"/>
+
+    <!-- Stepped Hawa Mahal facade and nearer rooftops. -->
+    <g transform="translate(850 80)">
+      <use xlink:href="#wing"/>
+      <use xlink:href="#wing" transform="scale(-1 1)"/>
+      <use xlink:href="#bay" color="#ffdc84"/>
+      <path d="M-18 100h36v70h-36z" fill="#bc4b50"/>
+      <use xlink:href="#window" y="139" color="#ffb763"/>
+    </g>
+    <g fill="#112b42">
+      <path d="M430 246v-14h56v-12h40v5h24v-18h44v-19h38v20h42v10h60v-9h40v13h24v12h111v-14h42v-18h66v49Z"/>
+      <use xlink:href="#pavilion" x="613" y="189"/>
+      <use xlink:href="#pavilion" x="753" y="210"/>
+      <use xlink:href="#pavilion" x="974" y="204"/>
+    </g>
+    <path d="M555 221h32m14-18h25m-25 14h25m17 9h20m35 5h16m27-8h23m201-6h19" fill="none" stroke="#ffbb75" stroke-width="6" stroke-dasharray="3 7"/>
+    <path d="M485 245q19-26 47-9 11-18 42-6 16-11 32-4 27 13 52 9l58 12 72-12 90 7 55-15h67v22Z" fill="#0b1f37"/>
+
+    <g font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+      <text x="49" y="118" font-size="75" letter-spacing="-2.8" font-weight="700" fill="#fff7e5">Bhavya Gupta</text>
+      <text x="54" y="166" font-size="26" letter-spacing="4" font-weight="600" fill="#ffcd8a">SOFTWARE DEVELOPER</text>
+    </g>
+  </g>
+</svg>
