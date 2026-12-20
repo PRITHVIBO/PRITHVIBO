@@ -31,8 +31,12 @@ I built **[DayPilot](https://github.com/PRITHVIBO/daypilot-main)** to bring prog
 As a **Project Lead Intern at KISTechnosoft**, I helped plan features and debug software. One question I bring to my own projects is what someone needs to do next.
 
 - **[PUPIL](https://github.com/PRITHVIBO/PUPIL-MERN)** helps students go from [choosing a course](https://prithvibo.github.io/PUPIL-MERN/legacy-reference/pupil-html/) to planning a study week. I built a React planner with local storage for guests and optional account sync through Node.js, Express and MongoDB.
-- **[Tutify](https://github.com/PRITHVIBO/Tutify)** helps when a student needs a tutor. At the 24-hour Enigma 2026 hackathon, we designed the steps from subject search to booking a session and sharing feedback. We reached **Round 3**.
 - **[Telecom Churn Dashboard](https://github.com/PRITHVIBO/Telecom_Churn_Dashboard)** makes a machine learning model usable outside a notebook. I built a Python and Streamlit interface where you can change a customer’s contract type and compare churn estimates.
+
+## Hackathons in 2026
+
+- On **12 September 2026**, I participated in the preliminary round of **Smart India Hackathon (SIH)**, organized by Swami Keshvanand Institute of Technology, Management & Gramothan (SKIT), Jaipur.
+- At **Enigma 2026**, we had 24 hours to build [Tutify](https://github.com/PRITHVIBO/Tutify). We designed a way for students to find a tutor by subject, book a session and share feedback. We reached **Round 3**.
 
 ## Technical writing
 
